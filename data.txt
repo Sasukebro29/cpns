@@ -1,0 +1,2 @@
+Latitude: -8.495804000000001 | Longitude: 119.887161 | Akurasi: 141 meter | Waktu: 2026-02-27 13:51:45
+Lokasi: https://www.google.com/maps?q=-8.495791,119.887161 | Akurasi: 212 meter | Waktu: 2026-02-27 13:54:14
